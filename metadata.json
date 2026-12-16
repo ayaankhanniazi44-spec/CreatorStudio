@@ -1,0 +1,6 @@
+{
+  "name": "CreatorStudio",
+  "description": "AI content creation studio with a dedicated Free API Keys Vault and instant multi-provider key switcher for Gemini, Groq, OpenRouter, Mistral, Hugging Face, Cerebras, Cohere, GitHub Models, and custom endpoints.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
